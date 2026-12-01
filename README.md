@@ -2,7 +2,7 @@
 
 <h1 align="center">Starforge extensions for SketchUp</h1>
 
-<p align="center">Free extensions for SketchUp 2024, 2025, 2026, Windows. Signed and encrypted by SketchUp's Developer Center.</p>
+<p align="center">Extensions for SketchUp 2024, 2025, 2026, Windows. Signed and encrypted by SketchUp's Developer Center.</p>
 
 | | Extension | Download |
 |---|---|---|

@@ -24,7 +24,7 @@
 - Video tutorials: https://www.youtube.com/@starforgetools
 - Extension Warehouse: https://extensions.sketchup.com/developer/8f5069f6-9f86-4857-9271-1949bb718d78
 - LinkedIn: https://www.linkedin.com/company/starforgetools
-- Facebook: https://www.facebook.com/profile.php?id=61596989077100
+- Facebook: https://www.facebook.com/starforgetools
 - Contact: starforge.tools@gmail.com
 
 Every version, with what changed, is under [Releases](https://github.com/starforgetools/starforge-extensions/releases).

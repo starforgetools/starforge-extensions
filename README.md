@@ -12,6 +12,7 @@
 | <img src="icons/project_hub.png" width="40" alt=""> | **[Project Hub](https://starforgetools.github.io/ext/project_hub.html)** 1.0.6<br>Construction phases, design options and references for a whole project, in one panel. | [Download 1.0.6](https://github.com/starforgetools/starforge-extensions/releases/download/phb-v1.0.6/phb_project_hub_v1.0.6.rbz) |
 | <img src="icons/beginner_guidance.png" width="40" alt=""> | **[Beginner Guidance](https://starforgetools.github.io/ext/beginner_guidance.html)** 1.1.0<br>Learn SketchUp by building: a house from scratch, step by step, with tips as you work. | [Download 1.1.0](https://github.com/starforgetools/starforge-extensions/releases/download/bgs-v1.1.0/bgs_beginner_guidance_v1.1.0.rbz) |
 | <img src="icons/smart_selection.png" width="40" alt=""> | **[Smart Selection Toolkit](https://starforgetools.github.io/ext/smart_selection.html)** 1.0.5<br>Select by what things are: material, tag, name, size or direction, and save selections. | [Download 1.0.5](https://github.com/starforgetools/starforge-extensions/releases/download/sst-v1.0.5/sst_smart_selection_v1.0.5.rbz) |
+| <img src="icons/voxel_forge.png" width="40" alt=""> | **[Voxel Forge](https://starforgetools.github.io/ext/voxel_forge.html)** 1.0.2<br>Build with textured blocks on a 3D grid: walls, brushes, examples, and an explorer to walk through it. | [Download 1.0.2](https://github.com/starforgetools/starforge-extensions/releases/download/vxf-v1.0.2/vxf_voxel_forge_v1.0.2.rbz) |
 
 ## Install
 
